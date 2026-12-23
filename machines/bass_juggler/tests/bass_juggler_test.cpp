@@ -760,8 +760,14 @@ static std::vector<Param> read_definition(std::string& press) {
         if (t == "id") params.push_back(Param{tokens[i + 1], "", -1, {}});
         else if (t == "label") params.back().label = tokens[i + 1];
         else if (t == "default") params.back().fallback = std::atof(tokens[i + 1].c_str() + 1);
-        else if (t == "labels")
-            for (size_t j = i + 1; j < tokens.size() && tokens[j] != "display"; ++j) params.back().labels.push_back(tokens[j]);
+        else if (t == "savedOrder") break;
+        else if (t == "labels") {
+            // Schema 2 stores a stable id and a visible label per choice.
+            while (i + 4 < tokens.size() && tokens[i + 1] == "id" && tokens[i + 3] == "label") {
+                params.back().labels.push_back(tokens[i + 4]);
+                i += 4;
+            }
+        }
     }
     return params;
 }

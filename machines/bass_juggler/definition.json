@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "id": "bass_juggler",
   "name": "Bass Juggler",
   "press": "page",
@@ -13,18 +13,47 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "1-2T",
-          "1-4",
-          "1-4T",
-          "1-8",
-          "1-8T",
-          "1-16",
-          "1-16T",
-          "1-32",
-          "1-32T"
+          {
+            "id": "choice0",
+            "label": "1-2T"
+          },
+          {
+            "id": "choice1",
+            "label": "1-4"
+          },
+          {
+            "id": "choice2",
+            "label": "1-4T"
+          },
+          {
+            "id": "choice3",
+            "label": "1-8"
+          },
+          {
+            "id": "choice4",
+            "label": "1-8T"
+          },
+          {
+            "id": "choice5",
+            "label": "1-16"
+          },
+          {
+            "id": "choice6",
+            "label": "1-16T"
+          },
+          {
+            "id": "choice7",
+            "label": "1-32"
+          },
+          {
+            "id": "choice8",
+            "label": "1-32T"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 0,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "cells",
@@ -33,17 +62,43 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "4444",
-          "5533",
-          "TRES",
-          "7CEL",
-          "44332",
-          "5432",
-          "43322",
-          "64321"
+          {
+            "id": "choice0",
+            "label": "4444"
+          },
+          {
+            "id": "choice1",
+            "label": "5533"
+          },
+          {
+            "id": "tres",
+            "label": "TRES"
+          },
+          {
+            "id": "choice3",
+            "label": "7CEL"
+          },
+          {
+            "id": "choice4",
+            "label": "44332"
+          },
+          {
+            "id": "choice5",
+            "label": "5432"
+          },
+          {
+            "id": "choice6",
+            "label": "43322"
+          },
+          {
+            "id": "choice7",
+            "label": "64321"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 1,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "perm",
@@ -52,129 +107,491 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "1",
-          "2",
-          "3",
-          "4",
-          "5",
-          "6",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12",
-          "13",
-          "14",
-          "15",
-          "16",
-          "17",
-          "18",
-          "19",
-          "20",
-          "21",
-          "22",
-          "23",
-          "24",
-          "25",
-          "26",
-          "27",
-          "28",
-          "29",
-          "30",
-          "31",
-          "32",
-          "33",
-          "34",
-          "35",
-          "36",
-          "37",
-          "38",
-          "39",
-          "40",
-          "41",
-          "42",
-          "43",
-          "44",
-          "45",
-          "46",
-          "47",
-          "48",
-          "49",
-          "50",
-          "51",
-          "52",
-          "53",
-          "54",
-          "55",
-          "56",
-          "57",
-          "58",
-          "59",
-          "60",
-          "61",
-          "62",
-          "63",
-          "64",
-          "65",
-          "66",
-          "67",
-          "68",
-          "69",
-          "70",
-          "71",
-          "72",
-          "73",
-          "74",
-          "75",
-          "76",
-          "77",
-          "78",
-          "79",
-          "80",
-          "81",
-          "82",
-          "83",
-          "84",
-          "85",
-          "86",
-          "87",
-          "88",
-          "89",
-          "90",
-          "91",
-          "92",
-          "93",
-          "94",
-          "95",
-          "96",
-          "97",
-          "98",
-          "99",
-          "100",
-          "101",
-          "102",
-          "103",
-          "104",
-          "105",
-          "106",
-          "107",
-          "108",
-          "109",
-          "110",
-          "111",
-          "112",
-          "113",
-          "114",
-          "115",
-          "116",
-          "117",
-          "118",
-          "119",
-          "120"
+          {
+            "id": "choice0",
+            "label": "1"
+          },
+          {
+            "id": "choice1",
+            "label": "2"
+          },
+          {
+            "id": "choice2",
+            "label": "3"
+          },
+          {
+            "id": "choice3",
+            "label": "4"
+          },
+          {
+            "id": "choice4",
+            "label": "5"
+          },
+          {
+            "id": "choice5",
+            "label": "6"
+          },
+          {
+            "id": "choice6",
+            "label": "7"
+          },
+          {
+            "id": "choice7",
+            "label": "8"
+          },
+          {
+            "id": "choice8",
+            "label": "9"
+          },
+          {
+            "id": "choice9",
+            "label": "10"
+          },
+          {
+            "id": "choice10",
+            "label": "11"
+          },
+          {
+            "id": "choice11",
+            "label": "12"
+          },
+          {
+            "id": "choice12",
+            "label": "13"
+          },
+          {
+            "id": "choice13",
+            "label": "14"
+          },
+          {
+            "id": "choice14",
+            "label": "15"
+          },
+          {
+            "id": "choice15",
+            "label": "16"
+          },
+          {
+            "id": "choice16",
+            "label": "17"
+          },
+          {
+            "id": "choice17",
+            "label": "18"
+          },
+          {
+            "id": "choice18",
+            "label": "19"
+          },
+          {
+            "id": "choice19",
+            "label": "20"
+          },
+          {
+            "id": "choice20",
+            "label": "21"
+          },
+          {
+            "id": "choice21",
+            "label": "22"
+          },
+          {
+            "id": "choice22",
+            "label": "23"
+          },
+          {
+            "id": "choice23",
+            "label": "24"
+          },
+          {
+            "id": "choice24",
+            "label": "25"
+          },
+          {
+            "id": "choice25",
+            "label": "26"
+          },
+          {
+            "id": "choice26",
+            "label": "27"
+          },
+          {
+            "id": "choice27",
+            "label": "28"
+          },
+          {
+            "id": "choice28",
+            "label": "29"
+          },
+          {
+            "id": "choice29",
+            "label": "30"
+          },
+          {
+            "id": "choice30",
+            "label": "31"
+          },
+          {
+            "id": "choice31",
+            "label": "32"
+          },
+          {
+            "id": "choice32",
+            "label": "33"
+          },
+          {
+            "id": "choice33",
+            "label": "34"
+          },
+          {
+            "id": "choice34",
+            "label": "35"
+          },
+          {
+            "id": "choice35",
+            "label": "36"
+          },
+          {
+            "id": "choice36",
+            "label": "37"
+          },
+          {
+            "id": "choice37",
+            "label": "38"
+          },
+          {
+            "id": "choice38",
+            "label": "39"
+          },
+          {
+            "id": "choice39",
+            "label": "40"
+          },
+          {
+            "id": "choice40",
+            "label": "41"
+          },
+          {
+            "id": "choice41",
+            "label": "42"
+          },
+          {
+            "id": "choice42",
+            "label": "43"
+          },
+          {
+            "id": "choice43",
+            "label": "44"
+          },
+          {
+            "id": "choice44",
+            "label": "45"
+          },
+          {
+            "id": "choice45",
+            "label": "46"
+          },
+          {
+            "id": "choice46",
+            "label": "47"
+          },
+          {
+            "id": "choice47",
+            "label": "48"
+          },
+          {
+            "id": "choice48",
+            "label": "49"
+          },
+          {
+            "id": "choice49",
+            "label": "50"
+          },
+          {
+            "id": "choice50",
+            "label": "51"
+          },
+          {
+            "id": "choice51",
+            "label": "52"
+          },
+          {
+            "id": "choice52",
+            "label": "53"
+          },
+          {
+            "id": "choice53",
+            "label": "54"
+          },
+          {
+            "id": "choice54",
+            "label": "55"
+          },
+          {
+            "id": "choice55",
+            "label": "56"
+          },
+          {
+            "id": "choice56",
+            "label": "57"
+          },
+          {
+            "id": "choice57",
+            "label": "58"
+          },
+          {
+            "id": "choice58",
+            "label": "59"
+          },
+          {
+            "id": "choice59",
+            "label": "60"
+          },
+          {
+            "id": "choice60",
+            "label": "61"
+          },
+          {
+            "id": "choice61",
+            "label": "62"
+          },
+          {
+            "id": "choice62",
+            "label": "63"
+          },
+          {
+            "id": "choice63",
+            "label": "64"
+          },
+          {
+            "id": "choice64",
+            "label": "65"
+          },
+          {
+            "id": "choice65",
+            "label": "66"
+          },
+          {
+            "id": "choice66",
+            "label": "67"
+          },
+          {
+            "id": "choice67",
+            "label": "68"
+          },
+          {
+            "id": "choice68",
+            "label": "69"
+          },
+          {
+            "id": "choice69",
+            "label": "70"
+          },
+          {
+            "id": "choice70",
+            "label": "71"
+          },
+          {
+            "id": "choice71",
+            "label": "72"
+          },
+          {
+            "id": "choice72",
+            "label": "73"
+          },
+          {
+            "id": "choice73",
+            "label": "74"
+          },
+          {
+            "id": "choice74",
+            "label": "75"
+          },
+          {
+            "id": "choice75",
+            "label": "76"
+          },
+          {
+            "id": "choice76",
+            "label": "77"
+          },
+          {
+            "id": "choice77",
+            "label": "78"
+          },
+          {
+            "id": "choice78",
+            "label": "79"
+          },
+          {
+            "id": "choice79",
+            "label": "80"
+          },
+          {
+            "id": "choice80",
+            "label": "81"
+          },
+          {
+            "id": "choice81",
+            "label": "82"
+          },
+          {
+            "id": "choice82",
+            "label": "83"
+          },
+          {
+            "id": "choice83",
+            "label": "84"
+          },
+          {
+            "id": "choice84",
+            "label": "85"
+          },
+          {
+            "id": "choice85",
+            "label": "86"
+          },
+          {
+            "id": "choice86",
+            "label": "87"
+          },
+          {
+            "id": "choice87",
+            "label": "88"
+          },
+          {
+            "id": "choice88",
+            "label": "89"
+          },
+          {
+            "id": "choice89",
+            "label": "90"
+          },
+          {
+            "id": "choice90",
+            "label": "91"
+          },
+          {
+            "id": "choice91",
+            "label": "92"
+          },
+          {
+            "id": "choice92",
+            "label": "93"
+          },
+          {
+            "id": "choice93",
+            "label": "94"
+          },
+          {
+            "id": "choice94",
+            "label": "95"
+          },
+          {
+            "id": "choice95",
+            "label": "96"
+          },
+          {
+            "id": "choice96",
+            "label": "97"
+          },
+          {
+            "id": "choice97",
+            "label": "98"
+          },
+          {
+            "id": "choice98",
+            "label": "99"
+          },
+          {
+            "id": "choice99",
+            "label": "100"
+          },
+          {
+            "id": "choice100",
+            "label": "101"
+          },
+          {
+            "id": "choice101",
+            "label": "102"
+          },
+          {
+            "id": "choice102",
+            "label": "103"
+          },
+          {
+            "id": "choice103",
+            "label": "104"
+          },
+          {
+            "id": "choice104",
+            "label": "105"
+          },
+          {
+            "id": "choice105",
+            "label": "106"
+          },
+          {
+            "id": "choice106",
+            "label": "107"
+          },
+          {
+            "id": "choice107",
+            "label": "108"
+          },
+          {
+            "id": "choice108",
+            "label": "109"
+          },
+          {
+            "id": "choice109",
+            "label": "110"
+          },
+          {
+            "id": "choice110",
+            "label": "111"
+          },
+          {
+            "id": "choice111",
+            "label": "112"
+          },
+          {
+            "id": "choice112",
+            "label": "113"
+          },
+          {
+            "id": "choice113",
+            "label": "114"
+          },
+          {
+            "id": "choice114",
+            "label": "115"
+          },
+          {
+            "id": "choice115",
+            "label": "116"
+          },
+          {
+            "id": "choice116",
+            "label": "117"
+          },
+          {
+            "id": "choice117",
+            "label": "118"
+          },
+          {
+            "id": "choice118",
+            "label": "119"
+          },
+          {
+            "id": "choice119",
+            "label": "120"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 2,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "pitch",
@@ -183,34 +600,111 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "ROOT",
-          "OCT",
-          "188",
-          "1881",
-          "R8B7",
-          "R8B78",
-          "R8R5",
-          "R5",
-          "R5LO",
-          "R55",
-          "R55R",
-          "R58",
-          "R585",
-          "R5B7",
-          "R5B78",
-          "R5B75",
-          "R535",
-          "PENT",
-          "MAJ",
-          "CHRD",
-          "DN",
-          "UD",
-          "PEDL",
-          "RTONE",
-          "WALK"
+          {
+            "id": "root",
+            "label": "ROOT"
+          },
+          {
+            "id": "oct",
+            "label": "OCT"
+          },
+          {
+            "id": "choice2",
+            "label": "188"
+          },
+          {
+            "id": "choice3",
+            "label": "1881"
+          },
+          {
+            "id": "r8B7",
+            "label": "R8B7"
+          },
+          {
+            "id": "r8B78",
+            "label": "R8B78"
+          },
+          {
+            "id": "r8R5",
+            "label": "R8R5"
+          },
+          {
+            "id": "r5",
+            "label": "R5"
+          },
+          {
+            "id": "r5Lo",
+            "label": "R5LO"
+          },
+          {
+            "id": "r55",
+            "label": "R55"
+          },
+          {
+            "id": "r55R",
+            "label": "R55R"
+          },
+          {
+            "id": "r58",
+            "label": "R58"
+          },
+          {
+            "id": "r585",
+            "label": "R585"
+          },
+          {
+            "id": "r5B7",
+            "label": "R5B7"
+          },
+          {
+            "id": "r5B78",
+            "label": "R5B78"
+          },
+          {
+            "id": "r5B75",
+            "label": "R5B75"
+          },
+          {
+            "id": "r535",
+            "label": "R535"
+          },
+          {
+            "id": "pent",
+            "label": "PENT"
+          },
+          {
+            "id": "maj",
+            "label": "MAJ"
+          },
+          {
+            "id": "chrd",
+            "label": "CHRD"
+          },
+          {
+            "id": "dn",
+            "label": "DN"
+          },
+          {
+            "id": "ud",
+            "label": "UD"
+          },
+          {
+            "id": "pedl",
+            "label": "PEDL"
+          },
+          {
+            "id": "rtone",
+            "label": "RTONE"
+          },
+          {
+            "id": "walk",
+            "label": "WALK"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 3,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "juggle",
@@ -219,19 +713,51 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "HOLD",
-          "CIRC1",
-          "CIRC2",
-          "CIRC4",
-          "GEN1",
-          "GEN2",
-          "GEN4",
-          "RND1",
-          "RND2",
-          "RND4"
+          {
+            "id": "hold",
+            "label": "HOLD"
+          },
+          {
+            "id": "circ1",
+            "label": "CIRC1"
+          },
+          {
+            "id": "circ2",
+            "label": "CIRC2"
+          },
+          {
+            "id": "circ4",
+            "label": "CIRC4"
+          },
+          {
+            "id": "gen1",
+            "label": "GEN1"
+          },
+          {
+            "id": "gen2",
+            "label": "GEN2"
+          },
+          {
+            "id": "gen4",
+            "label": "GEN4"
+          },
+          {
+            "id": "rnd1",
+            "label": "RND1"
+          },
+          {
+            "id": "rnd2",
+            "label": "RND2"
+          },
+          {
+            "id": "rnd4",
+            "label": "RND4"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 4,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "latch",
@@ -240,11 +766,19 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "OFF",
-          "ON"
+          {
+            "id": "off",
+            "label": "OFF"
+          },
+          {
+            "id": "on",
+            "label": "ON"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 5,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "gate",
@@ -253,28 +787,87 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "10",
-          "15",
-          "20",
-          "25",
-          "30",
-          "35",
-          "40",
-          "45",
-          "50",
-          "55",
-          "60",
-          "65",
-          "70",
-          "75",
-          "80",
-          "85",
-          "90",
-          "95",
-          "100"
+          {
+            "id": "choice0",
+            "label": "10"
+          },
+          {
+            "id": "choice1",
+            "label": "15"
+          },
+          {
+            "id": "choice2",
+            "label": "20"
+          },
+          {
+            "id": "choice3",
+            "label": "25"
+          },
+          {
+            "id": "choice4",
+            "label": "30"
+          },
+          {
+            "id": "choice5",
+            "label": "35"
+          },
+          {
+            "id": "choice6",
+            "label": "40"
+          },
+          {
+            "id": "choice7",
+            "label": "45"
+          },
+          {
+            "id": "choice8",
+            "label": "50"
+          },
+          {
+            "id": "choice9",
+            "label": "55"
+          },
+          {
+            "id": "choice10",
+            "label": "60"
+          },
+          {
+            "id": "choice11",
+            "label": "65"
+          },
+          {
+            "id": "choice12",
+            "label": "70"
+          },
+          {
+            "id": "choice13",
+            "label": "75"
+          },
+          {
+            "id": "choice14",
+            "label": "80"
+          },
+          {
+            "id": "choice15",
+            "label": "85"
+          },
+          {
+            "id": "choice16",
+            "label": "90"
+          },
+          {
+            "id": "choice17",
+            "label": "95"
+          },
+          {
+            "id": "choice18",
+            "label": "100"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 6,
+      "unit": "none",
+      "caption": "enumLabel"
     },
     {
       "id": "slide",
@@ -283,30 +876,362 @@
       "mapping": {
         "kind": "enum",
         "labels": [
-          "0",
-          "5",
-          "10",
-          "15",
-          "20",
-          "25",
-          "30",
-          "35",
-          "40",
-          "45",
-          "50",
-          "55",
-          "60",
-          "65",
-          "70",
-          "75",
-          "80",
-          "85",
-          "90",
-          "95",
-          "100"
+          {
+            "id": "choice0",
+            "label": "0"
+          },
+          {
+            "id": "choice1",
+            "label": "5"
+          },
+          {
+            "id": "choice2",
+            "label": "10"
+          },
+          {
+            "id": "choice3",
+            "label": "15"
+          },
+          {
+            "id": "choice4",
+            "label": "20"
+          },
+          {
+            "id": "choice5",
+            "label": "25"
+          },
+          {
+            "id": "choice6",
+            "label": "30"
+          },
+          {
+            "id": "choice7",
+            "label": "35"
+          },
+          {
+            "id": "choice8",
+            "label": "40"
+          },
+          {
+            "id": "choice9",
+            "label": "45"
+          },
+          {
+            "id": "choice10",
+            "label": "50"
+          },
+          {
+            "id": "choice11",
+            "label": "55"
+          },
+          {
+            "id": "choice12",
+            "label": "60"
+          },
+          {
+            "id": "choice13",
+            "label": "65"
+          },
+          {
+            "id": "choice14",
+            "label": "70"
+          },
+          {
+            "id": "choice15",
+            "label": "75"
+          },
+          {
+            "id": "choice16",
+            "label": "80"
+          },
+          {
+            "id": "choice17",
+            "label": "85"
+          },
+          {
+            "id": "choice18",
+            "label": "90"
+          },
+          {
+            "id": "choice19",
+            "label": "95"
+          },
+          {
+            "id": "choice20",
+            "label": "100"
+          }
         ]
       },
-      "display": "enum"
+      "slot": 7,
+      "unit": "none",
+      "caption": "enumLabel"
     }
-  ]
+  ],
+  "savedOrder": {
+    "parameters": [
+      [
+        "rate",
+        false,
+        [
+          "choice0",
+          "choice1",
+          "choice2",
+          "choice3",
+          "choice4",
+          "choice5",
+          "choice6",
+          "choice7",
+          "choice8"
+        ]
+      ],
+      [
+        "cells",
+        false,
+        [
+          "choice0",
+          "choice1",
+          "tres",
+          "choice3",
+          "choice4",
+          "choice5",
+          "choice6",
+          "choice7"
+        ]
+      ],
+      [
+        "perm",
+        false,
+        [
+          "choice0",
+          "choice1",
+          "choice2",
+          "choice3",
+          "choice4",
+          "choice5",
+          "choice6",
+          "choice7",
+          "choice8",
+          "choice9",
+          "choice10",
+          "choice11",
+          "choice12",
+          "choice13",
+          "choice14",
+          "choice15",
+          "choice16",
+          "choice17",
+          "choice18",
+          "choice19",
+          "choice20",
+          "choice21",
+          "choice22",
+          "choice23",
+          "choice24",
+          "choice25",
+          "choice26",
+          "choice27",
+          "choice28",
+          "choice29",
+          "choice30",
+          "choice31",
+          "choice32",
+          "choice33",
+          "choice34",
+          "choice35",
+          "choice36",
+          "choice37",
+          "choice38",
+          "choice39",
+          "choice40",
+          "choice41",
+          "choice42",
+          "choice43",
+          "choice44",
+          "choice45",
+          "choice46",
+          "choice47",
+          "choice48",
+          "choice49",
+          "choice50",
+          "choice51",
+          "choice52",
+          "choice53",
+          "choice54",
+          "choice55",
+          "choice56",
+          "choice57",
+          "choice58",
+          "choice59",
+          "choice60",
+          "choice61",
+          "choice62",
+          "choice63",
+          "choice64",
+          "choice65",
+          "choice66",
+          "choice67",
+          "choice68",
+          "choice69",
+          "choice70",
+          "choice71",
+          "choice72",
+          "choice73",
+          "choice74",
+          "choice75",
+          "choice76",
+          "choice77",
+          "choice78",
+          "choice79",
+          "choice80",
+          "choice81",
+          "choice82",
+          "choice83",
+          "choice84",
+          "choice85",
+          "choice86",
+          "choice87",
+          "choice88",
+          "choice89",
+          "choice90",
+          "choice91",
+          "choice92",
+          "choice93",
+          "choice94",
+          "choice95",
+          "choice96",
+          "choice97",
+          "choice98",
+          "choice99",
+          "choice100",
+          "choice101",
+          "choice102",
+          "choice103",
+          "choice104",
+          "choice105",
+          "choice106",
+          "choice107",
+          "choice108",
+          "choice109",
+          "choice110",
+          "choice111",
+          "choice112",
+          "choice113",
+          "choice114",
+          "choice115",
+          "choice116",
+          "choice117",
+          "choice118",
+          "choice119"
+        ]
+      ],
+      [
+        "pitch",
+        false,
+        [
+          "root",
+          "oct",
+          "choice2",
+          "choice3",
+          "r8B7",
+          "r8B78",
+          "r8R5",
+          "r5",
+          "r5Lo",
+          "r55",
+          "r55R",
+          "r58",
+          "r585",
+          "r5B7",
+          "r5B78",
+          "r5B75",
+          "r535",
+          "pent",
+          "maj",
+          "chrd",
+          "dn",
+          "ud",
+          "pedl",
+          "rtone",
+          "walk"
+        ]
+      ],
+      [
+        "juggle",
+        false,
+        [
+          "hold",
+          "circ1",
+          "circ2",
+          "circ4",
+          "gen1",
+          "gen2",
+          "gen4",
+          "rnd1",
+          "rnd2",
+          "rnd4"
+        ]
+      ],
+      [
+        "latch",
+        false,
+        [
+          "off",
+          "on"
+        ]
+      ],
+      [
+        "gate",
+        false,
+        [
+          "choice0",
+          "choice1",
+          "choice2",
+          "choice3",
+          "choice4",
+          "choice5",
+          "choice6",
+          "choice7",
+          "choice8",
+          "choice9",
+          "choice10",
+          "choice11",
+          "choice12",
+          "choice13",
+          "choice14",
+          "choice15",
+          "choice16",
+          "choice17",
+          "choice18"
+        ]
+      ],
+      [
+        "slide",
+        false,
+        [
+          "choice0",
+          "choice1",
+          "choice2",
+          "choice3",
+          "choice4",
+          "choice5",
+          "choice6",
+          "choice7",
+          "choice8",
+          "choice9",
+          "choice10",
+          "choice11",
+          "choice12",
+          "choice13",
+          "choice14",
+          "choice15",
+          "choice16",
+          "choice17",
+          "choice18",
+          "choice19",
+          "choice20"
+        ]
+      ]
+    ],
+    "shift": []
+  }
 }

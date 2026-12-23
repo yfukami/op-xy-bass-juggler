@@ -7,8 +7,9 @@
 //   because an empty Replace would release the root for good;
 // - update() is drained before every player step and after every press and
 //   release, so press and release mark their drain and the others are the clock.
-#include <opxy/divide.hpp>
-#include <opxy/player.hpp>
+#include <opxy_generated/bass_juggler/parameters.hpp>
+#include <opxy/math/Divide.hpp>
+#include <opxy/player/Player.hpp>
 
 namespace bass_juggler {
 using opxy::i32;
@@ -173,14 +174,14 @@ inline Params read_params(const Controls& c) {
     // The same nine rates as Euclidean Arp, in player steps.
     static const u16 rates[kRates] = {320, 240, 160, 120, 80, 60, 40, 30, 20};
     Params p;
-    p.rate = rates[choice(c.value[0], kRates)];
-    p.cells = choice(c.value[1], kCellSets);
-    p.perm = choice(c.value[2], kPerms);
-    p.pitch = choice(c.value[3], kPitches);
-    p.juggle = choice(c.value[4], kJuggles);
-    p.latch = choice(c.value[5], kLatches) == 1;
-    p.gate = 10 + 5 * choice(c.value[6], kGates);
-    p.slide = 5 * choice(c.value[7], kSlides);
+    p.rate = rates[static_cast<opxy::u32>(params::Values(c.value).rate())];
+    p.cells = static_cast<opxy::u32>(params::Values(c.value).cells());
+    p.perm = static_cast<opxy::u32>(params::Values(c.value).perm());
+    p.pitch = static_cast<opxy::u32>(params::Values(c.value).pitch());
+    p.juggle = static_cast<opxy::u32>(params::Values(c.value).juggle());
+    p.latch = static_cast<opxy::u32>(params::Values(c.value).latch()) == 1;
+    p.gate = 10 + 5 * static_cast<opxy::u32>(params::Values(c.value).gate());
+    p.slide = 5 * static_cast<opxy::u32>(params::Values(c.value).slide());
     p.reset_each_bar = kPitchResetEachBar;
     return p;
 }
@@ -603,7 +604,7 @@ bool update(State& s, const Controls& c, Update& change) {
         else clock_step(s, c);
     }
     if (s.drop_count) {
-        change.mode = opxy::player::Replace;
+        change.mode = opxy::player::UpdateMode::Replace;
         change.root = s.drops[--s.drop_count];
         change.plan.count = 0;  // ends the record for good
         if (++s.drain_calls >= kDrainLimit) s.draining = 0;
@@ -613,7 +614,7 @@ bool update(State& s, const Controls& c, Update& change) {
         s.draining = 0;
         return false;
     }
-    change.mode = opxy::player::Replace;
+    change.mode = opxy::player::UpdateMode::Replace;
     change.plan.count = 1;
     if (s.off_mask) {
         const u32 slot = lowest_bit(s.off_mask);
@@ -675,7 +676,7 @@ void display(const State& s, const Controls& c, Display& d) {
                                               "gen2", "gen4", "rnd1", "rnd2", "rnd4"};
     const Params p = read_params(c);
     u32 at = 0;
-    append(d.values[0], sizeof d.values[0], at, rates[opxy::player::choice(c.value[0], kRates)]);
+    append(d.values[0], sizeof d.values[0], at, rates[static_cast<opxy::u32>(params::Values(c.value).rate())]);
     at = 0;
     append(d.values[1], sizeof d.values[1], at, cells[p.cells]);
     show_number(d.values[2], home_index(p) + 1, "");

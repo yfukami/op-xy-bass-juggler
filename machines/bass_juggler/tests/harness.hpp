@@ -78,7 +78,7 @@ struct Host {
         player::Update change;
         u32 i = 0;
         for (; i < 8 && machine::update(state, controls, change); ++i) {
-            require(change.mode == player::Replace);
+            require(change.mode == player::UpdateMode::Replace);
             require(change.plan.count <= 8);
             // An empty Replace ends the root for good: only for a key the player let go.
             if (!change.plan.count) {
